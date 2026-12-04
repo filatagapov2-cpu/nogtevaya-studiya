@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ногтевая студия — маникюр и педикюр, Ульяновск</title>
+<meta name="description" content="Маникюр и педикюр в Ульяновске, Владимирская ул., 4. Ежедневно 10:00–21:00.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 2C24 8 26 15 26 21a10 9 0 0 1-20 0C6 15 8 8 16 2Z' fill='%236d1022'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--milk:#f5efe8;--cream:#ece2d8;--ink:#241a1c;--mute:#6a5a5c;--acc:#6d1022;--serif:'Cormorant Garamond','Cormorant',Georgia,serif;--sans:Manrope,system-ui,sans-serif;--almond:50% 50% 47% 47%/36% 36% 15% 15%}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--milk);color:var(--ink);font:400 16px/1.55 var(--sans);overflow-x:hidden}
+img{display:block;width:100%;height:100%;object-fit:cover;background:var(--cream)}
+a{color:inherit} a:focus-visible,button:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+.wrap{width:min(1200px,100% - 40px);margin-inline:auto}
+header{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:18px 0}
+.logo{font:500 clamp(21px,2.4vw,28px)/1 var(--serif);text-decoration:none;white-space:nowrap}
+nav{display:flex;gap:28px;align-items:center;font-size:14px} nav a{text-decoration:none;padding:8px 0}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 26px;border-radius:99px;background:var(--acc);color:#fff;text-decoration:none;font-weight:600;font-size:14px;border:1px solid var(--acc);transition:background .5s,border-color .5s}
+.btn.line{background:transparent;color:var(--acc)}
+header .btn{min-height:42px;padding:0 20px}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(24px,5vw,80px);align-items:center;padding:24px 0 80px}
+.kick{font-size:14px;color:var(--mute);margin-bottom:18px}
+h1{font:400 clamp(50px,7.6vw,112px)/.92 var(--serif);letter-spacing:-.01em}
+h1 em,h2 em{color:var(--acc);font-style:italic;transition:color .5s}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
+.pick{display:flex;flex-wrap:wrap;gap:24px;margin-top:30px;font:italic 400 24px var(--serif)} .pick a{text-underline-offset:6px;text-decoration-color:var(--acc)}
+.stage{justify-self:center;width:min(100%,430px)}
+.nail{position:relative;aspect-ratio:10/15;border-radius:var(--almond);overflow:hidden}
+.nail img{position:absolute;inset:0;opacity:0;transition:opacity .6s} .nail img.on{opacity:1}
+.nail::after{content:"";position:absolute;top:7%;left:16%;width:7%;height:34%;border-radius:99px;background:linear-gradient(rgba(255,255,255,.55),rgba(255,255,255,0));transform:rotate(14deg);pointer-events:none}
+.palette{display:flex;justify-content:center;gap:10px;margin-top:18px}
+.drop{width:48px;height:52px;background:none;border:0;cursor:pointer;display:grid;place-items:center}
+.drop i{width:26px;height:26px;background:var(--c);border-radius:0 50% 50% 50%;transform:rotate(45deg);transition:transform .3s}
+.drop[aria-pressed=true] i{transform:rotate(45deg) scale(1.3);box-shadow:0 0 0 2px var(--milk),0 0 0 3px var(--c)}
+.shade{text-align:center;font:italic 22px var(--serif)}
+section{padding:clamp(60px,8vw,110px) 0;scroll-margin-top:0}
+h2{font:400 clamp(42px,5.6vw,76px)/1 var(--serif);margin-bottom:44px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:48px clamp(14px,3vw,44px)}
+.w:nth-child(3n+2){transform:translateY(40px)}
+.al{aspect-ratio:3/4.4;border-radius:var(--almond);overflow:hidden}
+figcaption{text-align:center;margin-top:14px} figcaption b{display:block;font:italic 400 clamp(21px,2.2vw,28px)/1.1 var(--serif)} figcaption span{font-size:13px;color:var(--mute)}
+.price{background:var(--cream)}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:40px 80px}
+.cols>div{scroll-margin-top:24px}
+.cols h4{font:italic 400 34px var(--serif);color:var(--acc);border-bottom:1px solid var(--acc);padding-bottom:8px}
+ul{list-style:none} li{display:flex;justify-content:space-between;gap:16px;padding:20px 0;border-bottom:1px solid #d3c4b8}
+li h3{font:500 25px/1.15 var(--serif)} li p,.pr span{font-size:13px;color:var(--mute)}
+.pr{text-align:right;white-space:nowrap} .pr b{display:block;font:500 25px var(--serif)}
+.more{margin-top:34px;font:italic 24px/1.5 var(--serif);max-width:760px}
+.master{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(30px,6vw,90px);align-items:center}
+.mono{justify-self:center;width:min(100%,300px);aspect-ratio:10/15;border-radius:var(--almond);background:var(--acc);display:grid;place-items:center;color:var(--milk);font:italic 160px var(--serif);transition:background .5s}
+.master h2{margin-bottom:28px}
+blockquote{font:400 clamp(23px,2.5vw,31px)/1.25 var(--serif);padding:20px 0;border-top:1px solid #d3c4b8}
+cite{display:block;font:400 13px var(--sans);color:var(--mute);margin-top:8px}
+.room{display:grid;grid-template-columns:repeat(4,1fr);gap:14px} .room div{aspect-ratio:3/4.4;overflow:hidden;border-radius:999px 999px 4px 4px}
+.room div:nth-child(even){border-radius:4px 4px 999px 999px}
+.book{background:var(--acc);color:#fbf6f1;transition:background .5s}
+.book .wrap{display:grid;grid-template-columns:1.2fr .8fr;gap:48px;align-items:center}
+.book h2 em{color:inherit}
+.phone{display:inline-block;font:400 clamp(34px,5vw,64px)/1.1 var(--serif);text-decoration:none;white-space:nowrap}
+.book .btn{background:#fbf6f1;border-color:#fbf6f1;color:var(--acc)} .book .btn.line{background:transparent;color:#fbf6f1}
+.book a:focus-visible{outline-color:#fff}
+.info{margin-top:34px;display:grid;gap:6px}
+.door{justify-self:center;width:min(100%,300px);aspect-ratio:3/4.4;border-radius:999px 999px 6px 6px;overflow:hidden}
+footer{padding:28px 0 100px;font-size:13px;color:var(--mute)}
+.bar{display:none}
+@media(max-width:800px){
+ .wrap{width:calc(100% - 32px)} nav a:not(.btn){display:none}
+ .hero{grid-template-columns:minmax(0,1fr);padding:12px 0 56px;gap:34px}
+ .stage{width:min(86%,360px)}
+ h1{font-size:clamp(48px,15vw,84px)}
+ .grid{grid-template-columns:1fr 1fr;gap:30px 12px} .w:nth-child(3n+2){transform:none} .w:nth-child(even){transform:translateY(26px)} .w:last-child:nth-child(odd){grid-column:1/-1;width:calc(50% - 6px);justify-self:center}
+ .cols,.master,.book .wrap{grid-template-columns:minmax(0,1fr)}
+ .mono{width:190px;font-size:104px}
+ .room{grid-template-columns:1fr 1fr}
+ .cta .btn{flex:1 1 100%}
+ footer{padding-bottom:110px}
+ .bar{display:grid;grid-template-columns:1fr 1.4fr;gap:8px;position:fixed;left:12px;right:12px;bottom:calc(10px + env(safe-area-inset-bottom));z-index:9;padding:6px;border-radius:99px;background:rgba(245,239,232,.96);box-shadow:0 6px 30px rgba(36,26,28,.18)}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style></head><body>
+<header class="wrap"><a class="logo" href="#top">Ногтевая студия</a>
+<nav><a href="#works">Работы</a><a href="#price">Цены</a><a href="#master">Мастер</a><a href="#book">Контакты</a><a class="btn" href="https://dikidi.kz/1675348" target="_blank" rel="noopener">Записаться</a></nav></header>
+<main id="top">
+<div class="wrap hero">
+ <div><p class="kick">Ульяновск, Владимирская, 4 · ежедневно 10:00–21:00</p>
+  <h1>Маникюр,<br>на который<br><em>смотрят</em></h1>
+  <div class="cta"><a class="btn" href="https://dikidi.kz/1675348" target="_blank" rel="noopener">Записаться онлайн</a><a class="btn line" href="#works">Смотреть работы</a></div>
+  <div class="pick"><a href="#hands">Руки</a><a href="#feet">Ножки</a></div></div>
+ <div class="stage"><div class="nail"><img src="https://avatars.mds.yandex.net/get-altay/22248647/2a000001a1a550e7f4cfda7da3627c293262/XXXL" alt="Работа студии: Вишня и золото" referrerpolicy="no-referrer" class="on" fetchpriority="high"><img src="https://avatars.mds.yandex.net/get-altay/22121813/2a000001a1a550e50e179c17a072c05aa21a/XXXL" alt="Работа студии: Зефир" referrerpolicy="no-referrer" loading="lazy"><img src="https://avatars.mds.yandex.net/get-altay/21066541/2a000001a1a550e98c77c097fa6e5d691c39/XXXL" alt="Работа студии: Ясное небо" referrerpolicy="no-referrer" loading="lazy"><img src="https://avatars.mds.yandex.net/get-altay/22243220/2a000001a1a550e7c61802970ff85fbecd40/XXXL" alt="Работа студии: Полночь" referrerpolicy="no-referrer" loading="lazy"></div><div class="palette" role="group" aria-label="Выбор оттенка"><button type="button" class="drop" style="--c:#6d1022" data-i="0" data-n="Вишня и золото" aria-label="Оттенок: Вишня и золото" aria-pressed="true"><i></i></button><button type="button" class="drop" style="--c:#9c4a62" data-i="1" data-n="Зефир" aria-label="Оттенок: Зефир" aria-pressed="false"><i></i></button><button type="button" class="drop" style="--c:#2f4f73" data-i="2" data-n="Ясное небо" aria-label="Оттенок: Ясное небо" aria-pressed="false"><i></i></button><button type="button" class="drop" style="--c:#1c1719" data-i="3" data-n="Полночь" aria-label="Оттенок: Полночь" aria-pressed="false"><i></i></button></div><p class="shade" id="shade" aria-live="polite">Вишня и золото</p></div>
+</div>
+<section id="works"><div class="wrap"><h2>Коллекция <em>работ</em></h2><div class="grid"><figure class="w"><div class="al"><img src="https://avatars.mds.yandex.net/get-altay/22248647/2a000001a1a550e7f4cfda7da3627c293262/XXL" alt="Работа студии: Вишня и золото" referrerpolicy="no-referrer" loading="lazy"></div><figcaption><b>Вишня и золото</b><span>глянцевый красный</span></figcaption></figure><figure class="w"><div class="al"><img src="https://avatars.mds.yandex.net/get-altay/20759243/2a000001a1a550d2f6eedde3176ddd7ada80/XXL" alt="Работа студии: Горошек" referrerpolicy="no-referrer" loading="lazy"></div><figcaption><b>Горошек</b><span>молочный розовый, акцент</span></figcaption></figure><figure class="w"><div class="al"><img src="https://avatars.mds.yandex.net/get-altay/22243220/2a000001a1a550e7c61802970ff85fbecd40/XXL" alt="Работа студии: Полночь" referrerpolicy="no-referrer" loading="lazy"></div><figcaption><b>Полночь</b><span>чёрный с мерцанием</span></figcaption></figure><figure class="w"><div class="al"><img src="https://avatars.mds.yandex.net/get-altay/17771550/2a000001a1a550dc3f860187cf7803e54da7/XXL" alt="Работа студии: Белая кромка" referrerpolicy="no-referrer" loading="lazy"></div><figcaption><b>Белая кромка</b><span>классический френч</span></figcaption></figure><figure class="w"><div class="al"><img src="https://avatars.mds.yandex.net/get-altay/21648309/2a000001a1a550d34299a4746b00a571fef6/XXL" alt="Работа студии: Золотая пыль" referrerpolicy="no-referrer" loading="lazy"></div><figcaption><b>Золотая пыль</b><span>матовый графит</span></figcaption></figure><figure class="w"><div class="al"><img src="https://avatars.mds.yandex.net/get-altay/21066541/2a000001a1a550e98c77c097fa6e5d691c39/XXL" alt="Работа студии: Ясное небо" referrerpolicy="no-referrer" loading="lazy"></div><figcaption><b>Ясное небо</b><span>голубой</span></figcaption></figure><figure class="w"><div class="al"><img src="https://avatars.mds.yandex.net/get-altay/20828855/2a000001a1deaa50993ed877dbf451bf24d3/XXL" alt="Работа студии: Алая линия" referrerpolicy="no-referrer" loading="lazy"></div><figcaption><b>Алая линия</b><span>красный френч</span></figcaption></figure><figure class="w"><div class="al"><img src="https://avatars.mds.yandex.net/get-altay/22121813/2a000001a1a550e50e179c17a072c05aa21a/XXL" alt="Работа студии: Зефир" referrerpolicy="no-referrer" loading="lazy"></div><figcaption><b>Зефир</b><span>нежно-розовый</span></figcaption></figure><figure class="w"><div class="al"><img src="https://avatars.mds.yandex.net/get-altay/20076085/2a000001a1a550d90ad77b88766399615235/XXL" alt="Работа студии: Сливки" referrerpolicy="no-referrer" loading="lazy"></div><figcaption><b>Сливки</b><span>педикюр</span></figcaption></figure></div></div></section>
+<section id="price" class="price"><div class="wrap"><h2>Услуги <em>и цены</em></h2>
+ <div class="cols"><div id="hands"><h4>Руки</h4><ul><li><div><h3>Комбинированный маникюр</h3><p>с покрытием</p></div><div class="pr"><b>2300 ₽</b><span>2 ч</span></div></li><li><div><h3>Классический маникюр</h3><p>с покрытием</p></div><div class="pr"><b>2300–2500 ₽</b><span></span></div></li></ul></div><div id="feet"><h4>Ножки</h4><ul><li><div><h3>Полный педикюр</h3><p>покрытие и обработка стоп</p></div><div class="pr"><b>2800 ₽</b><span>2 ч</span></div></li><li><div><h3>Педикюр с гель-лаком</h3><p>без обработки стоп</p></div><div class="pr"><b>2300 ₽</b><span>1,3 ч</span></div></li></ul></div></div>
+ <p class="more">А ещё: мужской маникюр, аппаратный маникюр и педикюр, smart-педикюр, снятие маникюра.</p></div></section>
+<section id="master"><div class="wrap master"><div class="mono" aria-hidden="true">Л</div>
+ <div><h2>Мастер <em>Лилия</em></h2>
+ <blockquote>«Безупречная работа и уютная атмосфера при каждом визите»<cite>Екатерина Ч., из отзыва</cite></blockquote>
+ <blockquote>«Чуткий и внимательный мастер»<cite>Анастасия Ахмедова, из отзыва</cite></blockquote>
+ <blockquote>«Все всегда идеально, стильно, аккуратно и именно так, как я хочу»<cite>Кристина Матренина, из отзыва</cite></blockquote></div></div></section>
+<section aria-label="Интерьер студии" style="padding-top:0"><div class="wrap"><h2>Внутри <em>студии</em></h2><div class="room">
+ <div><img src="https://avatars.mds.yandex.net/get-altay/21324406/2a000001a1a22e7b3bb48a664e8062f4f8e4/XXL" alt="Круглое зеркало с подсветкой" referrerpolicy="no-referrer" loading="lazy"></div><div><img src="https://avatars.mds.yandex.net/get-altay/22041182/2a000001a1a22e7d1c4bb11e3a495392f370/XXL" alt="Декор из сухоцветов" referrerpolicy="no-referrer" loading="lazy"></div><div><img src="https://avatars.mds.yandex.net/get-altay/18762053/2a000001a1a22e74b9efd0c11761ddbf93be/XXL" alt="Маникюрный стол" referrerpolicy="no-referrer" loading="lazy"></div><div><img src="https://avatars.mds.yandex.net/get-altay/20977606/2a000001a1a22e8060b70003fe2a5bdedfc4/XXL" alt="Педикюрное кресло" referrerpolicy="no-referrer" loading="lazy"></div></div></div></section>
+<section id="book" class="book"><div class="wrap"><div><h2>Ваше <em>время</em></h2>
+ <a class="phone" href="tel:+79061467815">+7 906 146-78-15</a>
+ <div class="cta"><a class="btn" href="https://dikidi.kz/1675348" target="_blank" rel="noopener">Записаться онлайн</a><a class="btn line" href="https://t.me/lilypronails" target="_blank" rel="noopener">Telegram-канал</a><a class="btn line" href="https://yandex.ru/maps/org/nogtevaya_studiya/195215938270/" target="_blank" rel="noopener">Построить маршрут</a></div>
+ <div class="info"><p>Ульяновск, Владимирская ул., 4</p><p>Ежедневно 10:00–21:00, по предварительной записи</p><p>Есть парковка, Wi-Fi и туалет. С животными нельзя.</p></div></div>
+ <div class="door"><img src="https://avatars.mds.yandex.net/get-altay/20089935/2a000001a1a22efcb437498d3b2c6c160f08/XXL" alt="Вход в здание студии" referrerpolicy="no-referrer" loading="lazy"></div></div></section>
+</main>
+<footer class="wrap">Ногтевая студия · Ульяновск</footer>
+<div class="bar"><a class="btn line" href="tel:+79061467815">Позвонить</a><a class="btn" href="https://dikidi.kz/1675348" target="_blank" rel="noopener">Записаться</a></div>
+<script>
+const shots=document.querySelectorAll('.nail img'),drops=document.querySelectorAll('.drop');
+drops.forEach(d=>d.addEventListener('click',()=>{
+ drops.forEach(x=>x.setAttribute('aria-pressed',x===d));
+ shots.forEach((s,i)=>s.classList.toggle('on',i==d.dataset.i));
+ document.documentElement.style.setProperty('--acc',d.style.getPropertyValue('--c'));
+ document.getElementById('shade').textContent=d.dataset.n;
+}));
+</script>
+</body></html>
