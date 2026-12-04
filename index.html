@@ -50,7 +50,7 @@ li h3{font:500 25px/1.15 var(--serif)} li p,.pr span{font-size:13px;color:var(--
 .pr{text-align:right;white-space:nowrap} .pr b{display:block;font:500 25px var(--serif)}
 .more{margin-top:34px;font:italic 24px/1.5 var(--serif);max-width:760px}
 .master{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(30px,6vw,90px);align-items:center}
-.mono{justify-self:center;width:min(100%,300px);aspect-ratio:10/15;border-radius:var(--almond);background:var(--acc);display:grid;place-items:center;color:var(--milk);font:italic 82px var(--serif);transition:background .5s}
+.mono{justify-self:center;width:min(100%,300px);aspect-ratio:10/15;border-radius:var(--almond);overflow:hidden}
 .master h2{margin-bottom:28px}
 blockquote{font:400 clamp(23px,2.5vw,31px)/1.25 var(--serif);padding:20px 0;border-top:1px solid #d3c4b8}
 cite{display:block;font:400 13px var(--sans);color:var(--mute);margin-top:8px}
@@ -73,7 +73,7 @@ footer{padding:28px 0 100px;font-size:13px;color:var(--mute)}
  h1{font-size:clamp(42px,12.5vw,72px)}
  .grid{grid-template-columns:1fr 1fr;gap:30px 12px} .w:nth-child(3n+2){transform:none} .w:nth-child(even){transform:translateY(26px)} .w:last-child:nth-child(odd){grid-column:1/-1;width:calc(50% - 6px);justify-self:center}
  .cols,.master,.book .wrap{grid-template-columns:minmax(0,1fr)}
- .mono{width:190px;font-size:58px}
+
  .room{grid-template-columns:1fr 1fr}
  .cta .btn{flex:1 1 100%}
  footer{padding-bottom:110px}
@@ -110,7 +110,7 @@ blockquote{background:#fff;border:0;border-radius:28px 28px 28px 6px;padding:18p
  .w{flex-basis:66vw}
  .rail{padding-inline:16px;scroll-padding-inline:16px;gap:14px}
  .quotes{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:10px} blockquote{flex:0 0 84%;scroll-snap-align:start;font-size:22px}
- .master{gap:22px;text-align:center} .master>div{min-width:0} .mono{width:130px;font-size:40px}
+ .master{gap:22px;text-align:center} .master>div{min-width:0} .mono{width:230px}
  .room{display:flex;overflow-x:auto;scroll-snap-type:x mandatory} .room div{flex:0 0 52%;scroll-snap-align:start}
  .bar{grid-template-columns:1fr 1fr 1.5fr} .bar .btn{padding:0 8px}
 }
@@ -130,7 +130,7 @@ blockquote{background:#fff;border:0;border-radius:28px 28px 28px 6px;padding:18p
  <p class="more">А ещё: мужской маникюр, аппаратный маникюр и педикюр, smart-педикюр, снятие маникюра.</p>
  <a class="btn wide" href="https://dikidi.kz/1675348" target="_blank" rel="noopener">Выбрать время ♡</a></div></section>
 <section id="works"><div class="wrap"><div class="head"><h2>Любимые <em>образы</em></h2><div class="arr"><button type="button" data-t="rail" data-d="-1" aria-label="Назад">←</button><button type="button" data-t="rail" data-d="1" aria-label="Вперёд">→</button></div></div></div><div class="rail" id="rail" tabindex="0" aria-label="Работы студии, листайте вбок"><figure class="w"><div class="al"><img src="https://avatars.mds.yandex.net/get-altay/22248647/2a000001a1a550e7f4cfda7da3627c293262/XXL" alt="Работа студии: Вишня и золото" referrerpolicy="no-referrer" loading="lazy"></div><figcaption><i style="--c:#b3122c"></i><b>Вишня и золото</b><span>глянцевый красный</span></figcaption></figure><figure class="w"><div class="al"><img src="https://avatars.mds.yandex.net/get-altay/20759243/2a000001a1a550d2f6eedde3176ddd7ada80/XXL" alt="Работа студии: Горошек" referrerpolicy="no-referrer" loading="lazy"></div><figcaption><i style="--c:#f1c9cf"></i><b>Горошек</b><span>молочный розовый, акцент</span></figcaption></figure><figure class="w"><div class="al"><img src="https://avatars.mds.yandex.net/get-altay/22243220/2a000001a1a550e7c61802970ff85fbecd40/XXL" alt="Работа студии: Полночь" referrerpolicy="no-referrer" loading="lazy"></div><figcaption><i style="--c:#1c1719"></i><b>Полночь</b><span>чёрный с мерцанием</span></figcaption></figure><figure class="w"><div class="al"><img src="https://avatars.mds.yandex.net/get-altay/17771550/2a000001a1a550dc3f860187cf7803e54da7/XXL" alt="Работа студии: Белая кромка" referrerpolicy="no-referrer" loading="lazy"></div><figcaption><i style="--c:#f6e3df"></i><b>Белая кромка</b><span>классический френч</span></figcaption></figure><figure class="w"><div class="al"><img src="https://avatars.mds.yandex.net/get-altay/21648309/2a000001a1a550d34299a4746b00a571fef6/XXL" alt="Работа студии: Золотая пыль" referrerpolicy="no-referrer" loading="lazy"></div><figcaption><i style="--c:#4a4440"></i><b>Золотая пыль</b><span>матовый графит</span></figcaption></figure><figure class="w"><div class="al"><img src="https://avatars.mds.yandex.net/get-altay/21066541/2a000001a1a550e98c77c097fa6e5d691c39/XXL" alt="Работа студии: Ясное небо" referrerpolicy="no-referrer" loading="lazy"></div><figcaption><i style="--c:#7fa8dc"></i><b>Ясное небо</b><span>голубой</span></figcaption></figure><figure class="w"><div class="al"><img src="https://avatars.mds.yandex.net/get-altay/20828855/2a000001a1deaa50993ed877dbf451bf24d3/XXL" alt="Работа студии: Алая линия" referrerpolicy="no-referrer" loading="lazy"></div><figcaption><i style="--c:#c0223a"></i><b>Алая линия</b><span>красный френч</span></figcaption></figure><figure class="w"><div class="al"><img src="https://avatars.mds.yandex.net/get-altay/22121813/2a000001a1a550e50e179c17a072c05aa21a/XXL" alt="Работа студии: Зефир" referrerpolicy="no-referrer" loading="lazy"></div><figcaption><i style="--c:#e9b9d6"></i><b>Зефир</b><span>нежно-розовый</span></figcaption></figure><figure class="w"><div class="al"><img src="https://avatars.mds.yandex.net/get-altay/20076085/2a000001a1a550d90ad77b88766399615235/XXL" alt="Работа студии: Сливки" referrerpolicy="no-referrer" loading="lazy"></div><figcaption><i style="--c:#f3e9a8"></i><b>Сливки</b><span>педикюр</span></figcaption></figure></div></section>
-<section id="master"><div class="wrap master"><div class="mono" aria-hidden="true">Лилия</div>
+<section id="master"><div class="wrap master"><div class="mono"><img src="liliya.jpg" alt="Мастер Лилия" width="410" height="615" loading="lazy"></div>
  <div><h2>Мастер <em>Лилия</em></h2>
  <div class="quotes" tabindex="0" aria-label="Отзывы, листайте вбок"><blockquote>«Безупречная работа и уютная атмосфера при каждом визите»<cite>Екатерина Ч., из отзыва</cite></blockquote>
  <blockquote>«Чуткий и внимательный мастер»<cite>Анастасия Ахмедова, из отзыва</cite></blockquote>
